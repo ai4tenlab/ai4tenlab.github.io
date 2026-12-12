@@ -110,6 +110,12 @@
       margin: 0 0 20px;
       font-size: 15.5px;
     }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
     .cta {
       display: inline-block;
       background: #fee500;
@@ -120,7 +126,23 @@
       border-radius: 12px;
       font-size: 15px;
     }
-    .cta:hover { filter: brightness(0.97); }
+    .cta-secondary {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #b7e4c7;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 14.5px;
+    }
+    .cta:hover, .cta-secondary:hover { filter: brightness(0.97); }
+    td a, footer a, .blog-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-underline-offset: 3px;
+    }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -230,9 +252,14 @@
           장 보러 오신 길에 아이와 편하게 들러 회원가입 없이 무료로 책을 읽고, 이야기로 수학·과학의 원리를 만나는 공간이에요.
           오픈채팅방에 들어오시면 무료 〈수학편지〉와 크리스마스 이벤트 소식을 가장 먼저 받아보실 수 있습니다.
         </p>
-        <a class="cta" href="https://open.kakao.com/o/psio2zji" target="_blank" rel="noopener noreferrer">
-          카카오톡 오픈채팅방 입장하기
-        </a>
+        <div class="cta-row">
+          <a class="cta" href="https://open.kakao.com/o/psio2zji" target="_blank" rel="noopener noreferrer">
+            카카오톡 오픈채팅방 입장하기
+          </a>
+          <a class="cta-secondary" href="https://lasbook.tistory.com" target="_blank" rel="noopener noreferrer">
+            라스북 인문수학 블로그 보기
+          </a>
+        </div>
       </div>
     </section>
 
@@ -259,6 +286,10 @@
           <th>오픈채팅방</th>
           <td><a href="https://open.kakao.com/o/psio2zji" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/psio2zji</a> (관리자 공지 전용)</td>
         </tr>
+        <tr>
+          <th>공식 블로그</th>
+          <td><a href="https://lasbook.tistory.com" target="_blank" rel="noopener noreferrer">lasbook.tistory.com</a> (라스북 철학·인문수학 아카이브)</td>
+        </tr>
       </table>
     </section>
 
@@ -282,6 +313,11 @@
           <strong>3. 머무는 무료 도서관</strong>
           책을 파는 곳을 넘어, 장 보러 온 가족이 편안히 머물며 독서 문화를 즐기는 공간입니다.
         </div>
+      </div>
+      <div class="highlight">
+        <strong>라스북의 철학과 이야기를 더 깊이 읽고 싶다면</strong><br />
+        공식 티스토리 블로그에서 「AI 시대 아이에게 진짜 필요한 인문수학」, 「공식·연습문제 없는 수학책 4,000종의 비밀」, 자연과 생체모방 이야기까지 꾸준히 연재하고 있습니다.<br />
+        <a class="blog-link" href="https://lasbook.tistory.com" target="_blank" rel="noopener noreferrer">라스북 공식 티스토리 바로가기 (lasbook.tistory.com) →</a>
       </div>
     </section>
 
@@ -343,7 +379,9 @@
     </section>
 
     <footer>
-      라스브러리 안산점 안내 페이지 · <a href="https://open.kakao.com/o/psio2zji" target="_blank" rel="noopener noreferrer">오픈채팅방 바로가기</a>
+      라스브러리 안산점 안내 페이지 ·
+      <a href="https://open.kakao.com/o/psio2zji" target="_blank" rel="noopener noreferrer">오픈채팅방 바로가기</a> ·
+      <a href="https://lasbook.tistory.com" target="_blank" rel="noopener noreferrer">공식 티스토리 블로그</a>
     </footer>
   </main>
 </body>
